@@ -12,3 +12,6 @@ Consider:
 
 Windows:
  - A number of Smiles-based named R-Groups in the library are colliding, therefore around 30 R-Groups are missing and a warning is issued
+
+HPC:
+ - Automatic initialisation of the library grid mols2grid is experiencing issues on a cluster. This might require a future change in the API to make this part manual on demand. 
