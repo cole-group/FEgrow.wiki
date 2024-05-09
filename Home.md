@@ -15,3 +15,6 @@ Windows:
 
 HPC:
  - Automatic initialisation of the library grid mols2grid is experiencing issues on a cluster. This might require a future change in the API to make this part manual on demand. 
+
+Updates:
+ - now that serialisation also carries properties, they can be used to avoid returning extra data from Dask functions
