@@ -21,4 +21,4 @@ Updates:
 
 
 Small features:
- - quick building of datasets cs.add_rgroups with it.products (example in #71)
+ - quick building of datasets cs.add_rgroups with it.products (example in [#71](../issues/71))
