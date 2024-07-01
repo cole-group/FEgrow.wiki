@@ -18,3 +18,7 @@ HPC:
 
 Updates:
  - now that serialisation also carries properties, they can be used to avoid returning extra data from Dask functions
+
+
+Small features:
+ - quick building of datasets cs.add_rgroups with it.products (example in #71)
